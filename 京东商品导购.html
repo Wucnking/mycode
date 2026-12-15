@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>京东商品导购</title>
+    <style>
+        /* 清除所有元素默认内外边距 */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+
+        /* 导购区：740px * 620px，圆角 15px，浏览器居中 */
+        .guide {
+            width: 740px;
+            height: 620px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #ccc;
+            box-sizing: border-box;
+            padding: 30px 37px;
+        }
+
+        .guide h1 {
+            text-align: center;
+            color: #e4393c;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        /* 商品区：3 列 2 行 */
+        .goods {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            row-gap: 28px;
+        }
+
+        /* 单个商品盒子：10px 凹槽边框 #9966cc，阴影 #ccc */
+        .item {
+            width: 186px;
+            background-color: #fff;
+            border: 10px groove #9966cc;
+            box-shadow: 4px 4px 12px #ccc;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .item img {
+            display: block;
+            width: 186px;
+            height: 204px;
+        }
+
+        /* 鼠标悬停：边框变为虚线，颜色 #9999cc */
+        .item:hover {
+            border-style: dashed;
+            border-color: #9999cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="guide">
+        <h1>京东商品导购</h1>
+        <div class="goods">
+            <div class="item"><img src="images/image5-2-1.jpg" alt="麦包包单肩包"></div>
+            <div class="item"><img src="images/image5-2-2.jpg" alt="adidas休闲鞋"></div>
+            <div class="item"><img src="images/image5-2-3.jpg" alt="NB女子复古鞋"></div>
+            <div class="item"><img src="images/image5-2-4.jpg" alt="VANS女子硫化鞋"></div>
+            <div class="item"><img src="images/image5-2-5.jpg" alt="匡威经典低帮鞋"></div>
+            <div class="item"><img src="images/image5-2-6.jpg" alt="Belle羊皮女鞋"></div>
+        </div>
+    </div>
+</body>
+</html>

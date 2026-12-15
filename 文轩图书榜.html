@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>文轩图书榜</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+
+        .wrap {
+            width: 720px;
+            margin: 30px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #ccc;
+            box-sizing: border-box;
+            padding: 25px 30px;
+        }
+
+        .wrap h1 {
+            font-size: 26px;
+            color: #333;
+            border-left: 5px solid #ff6600;
+            padding-left: 12px;
+            margin-bottom: 25px;
+        }
+
+        /* 单个图书条目 */
+        .book {
+            display: flex;
+            border: 1px solid #e5e5e5;
+            border-radius: 10px;
+            padding: 18px;
+            box-shadow: 2px 2px 8px #eee;
+        }
+
+        /* 排名序号 */
+        .rank {
+            font-size: 22px;
+            font-weight: bold;
+            color: #ff6600;
+            width: 40px;
+            line-height: 160px;
+            text-align: center;
+        }
+
+        /* 封面占位框 */
+        .cover {
+            width: 120px;
+            height: 160px;
+            margin-right: 20px;
+            background: linear-gradient(135deg, #ffe9d6, #ffd0a8);
+            border: 1px solid #eee;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #a05a00;
+            font-size: 14px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .info {
+            flex: 1;
+        }
+
+        .title {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .title .comment {
+            font-size: 13px;
+            color: #999;
+            margin-left: 8px;
+        }
+
+        .meta {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 12px;
+        }
+
+        .desc {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .buy {
+            font-size: 14px;
+        }
+
+        .buy a {
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            background-color: #ff6600;
+            border-radius: 4px;
+            padding: 5px 14px;
+            margin-right: 10px;
+        }
+
+        .price {
+            color: #e4393c;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .price small {
+            font-size: 13px;
+            font-weight: normal;
+        }
+
+        .origin {
+            color: #999;
+            font-size: 13px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h1>文轩图书榜</h1>
+        <div class="book">
+            <div class="rank">99</div>
+            <div class="cover">Web前端开发技术</div>
+            <div class="info">
+                <div class="title">Web前端开发技术：HTML5、CSS3、JavaScript（第3版）<span class="comment">(350条评论)</span></div>
+                <div class="meta">储久良 编著　2018年07月　清华大学出版社</div>
+                <div class="desc">全书详细地介绍HTML、CSS、DIV、HTML5基础和CSS3应用、JavaScript、DOM与BOM、HTML5高级应用等部分的基本语法和关键应用。</div>
+                <div class="buy">
+                    <a href="#">购买</a><a href="#">收藏</a>
+                    <span class="price">47.60元 <small>（8.0折）</small></span>
+                    <span class="origin">定价：￥59.50元</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
